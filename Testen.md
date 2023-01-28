@@ -29,4 +29,4 @@ Ik heb de media queries getest doormiddel van background colors per schermweerga
 
 
 # Vrijdag code/design review
-coming soon...
+![image](https://user-images.githubusercontent.com/74552944/215260789-52f22223-7520-42c3-a101-d5e071a7262d.png)
