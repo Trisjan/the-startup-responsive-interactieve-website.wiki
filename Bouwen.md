@@ -28,10 +28,21 @@ Aan het begin heb ik custom properties gemaakt. Dit heb ik gedaan omdat ik zelf 
 Op de about us pagina heb ik gebruik gemaakt van grid. Zo was het makkelijker voor mij om de layout te veranderen tussen small / medium sized scherm en large / extra large schermen.
 
 # Mobiele menu
+## HTML
 ![image](https://user-images.githubusercontent.com/74552944/215167835-08e3965a-f4b1-4270-9dc0-ccc4aa0a577e.png)
 
+In de html heb ik voor de gehele nav een section gemaakt. Daarin zijn de logo, navbar items en de hamburger menu ingestopt. De menu items zitten in de `<nav class="navigation">`. Dit heb ik gedaan zodat ik deze items apart kan stylen in de css van de logo  en de hamburger menu icon. De hamburger menu is simpel weg een item ik in een div heb gezet.
+
+## Javascript
 ![image](https://user-images.githubusercontent.com/74552944/215167946-b42f0f8e-4728-46e5-b9bb-bdff0082234b.png)
 
-![image](https://user-images.githubusercontent.com/74552944/215168895-25885eb1-74ef-4c8e-b336-0309f49c1b57.png)
+Ik heb een de classes open-menu & navigation van de html in een variable gezet in de javascript. Vervolgens heb ik een eventlistener gezet op de variabele van de open-menu class. De eventlistener moet reageren op een click van een user input. Zodra deze click wordt herkent, wordt er een function aangeroepen. Vervolgens heb ik de function defined. De function showMenu zet een class "active" in de css aan of uit op html element met de class navigation.
 
+## CSS
+![image](https://user-images.githubusercontent.com/74552944/215261909-870499b7-d1b2-4341-9c1f-810934d2e271.png)
 
+Dit is de code voor de small en medium screens. Deze code wordt dus geactiveerd wanneer de schermen kleiner zijn dan 50.5em of 808px.
+
+![image](https://user-images.githubusercontent.com/74552944/215259771-dcc8b843-6f9a-462a-b082-3feea0757e71.png)
+
+Deze code wordt uitgevoerd voor large of extra large screens. Bijvoorbeeld dat de navigation items gedisplayed worden in de nav terwijl ze eerst op display:none stonden. Ook wordt de hamburger menu display op none gezet.
