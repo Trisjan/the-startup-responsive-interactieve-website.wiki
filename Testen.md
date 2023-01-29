@@ -1,5 +1,6 @@
 # Media queries testen
 Ik heb de media queries getest doormiddel van background colors per schermweergave
+
 ![image](https://user-images.githubusercontent.com/74552944/215158730-e2ef8d89-3945-4d2f-af64-3f6f377805c4.png)
 
 ![image](https://user-images.githubusercontent.com/74552944/215158789-ee54afd2-df34-4b66-9d22-0350f4f7568a.png)
@@ -21,11 +22,21 @@ Ik heb de media queries getest doormiddel van background colors per schermweerga
 ## Home page
 ![image](https://user-images.githubusercontent.com/74552944/215161046-085c62fb-5d47-493c-8db9-24445f792c3a.png)
 
+### Na fix
+![image](https://user-images.githubusercontent.com/74552944/215360807-6764285c-b39a-4069-8b73-4b4c378d73b4.png)
+
 ## Product page
 ![image](https://user-images.githubusercontent.com/74552944/215161275-fdc50e4c-4659-4c69-a572-ccdf23fd6385.png)
 
+### Na fix
+![image](https://user-images.githubusercontent.com/74552944/215360822-bf3e67cd-11f6-40eb-aef4-85c12c84a910.png)
+
 ## About us page
 ![image](https://user-images.githubusercontent.com/74552944/215161416-96d8a85f-fde8-4acb-a12a-5c82c98b38c0.png)
+
+### Na fix
+![image](https://user-images.githubusercontent.com/74552944/215360768-b3b29468-04ba-438a-8b4a-86c2e302240c.png)
+
 
 
 # Vrijdag code/design review
